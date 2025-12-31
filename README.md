@@ -17,7 +17,7 @@ The analysis is based on a public Twitter dataset containing political tweets al
 - Timestamp  
 - Likes and retweets  
 
-(The dataset is publicly available and linked within the notebook.)
+dataset link(kaggle): https://www.kaggle.com/datasets/adritpal08/dataset-of-indian-politics-tweets-and-reactions
 
 ---
 
